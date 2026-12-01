@@ -1,5 +1,5 @@
 # Notebook dependencies (Python). On Google Colab almost everything is preinstalled;
-# the notebook installs pystac_client and rasterio in its first cell.
+# the notebooks install pystac_client, rasterio and wtss in their first cell.
 numpy>=1.26
 pandas
 geopandas
@@ -10,3 +10,6 @@ scikit-learn
 rasterio
 shapely>=2.0
 pystac-client
+statsmodels
+git+https://github.com/brazil-data-cube/wtss.py@b-0.7
+# Exercise 3 (R): terra, randomForest, ggplot2, reshape2 (installed by the notebook if missing)

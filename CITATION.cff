@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use this notebook or the reference samples, please cite them as below."
-title: "Time Series Phenology Lab: from data cube to map with the Brazil Data Cube (notebook and reference samples, Teles Pires, Mato Grosso, 2019)"
+message: "If you use these notebooks or the reference samples, please cite them as below."
+title: "Time Series Phenology Lab: from data cube to map with the Brazil Data Cube (notebooks and reference samples, Teles Pires, Mato Grosso, 2019)"
 type: software
 authors:
   - family-names: "Bendini"
@@ -12,12 +12,12 @@ authors:
     given-names: "Thales Sehn"
     affiliation: "National Institute for Space Research (INPE)"
     orcid: "https://orcid.org/0000-0002-0876-0501"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-01"
 license:
   - MIT
   - CC-BY-4.0
-# doi: "10.5281/zenodo.XXXXXXX"          # after the first Zenodo release
+doi: "10.5281/zenodo.24729291"
 repository-code: "https://github.com/hnbendini/time-series-phenology-lab"
 keywords:
   - satellite image time series

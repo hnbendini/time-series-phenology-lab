@@ -2,7 +2,7 @@
 
 **From data cube to map: satellite image time series, phenology and classification with the Brazil Data Cube**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24729292.svg)](https://doi.org/10.5281/zenodo.24729292)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hnbendini/time-series-phenology-lab/blob/main/notebooks/time_series_phenology_lab.ipynb)
 
 A teaching notebook (Python, Google Colab) that walks through the complete workflow of land use and land cover mapping with satellite image time series from the [Brazil Data Cube](https://github.com/brazil-data-cube) (BDC).

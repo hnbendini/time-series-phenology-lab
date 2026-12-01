@@ -57,7 +57,7 @@ Both allow use, adaptation and redistribution, **as long as the authors are cred
 
 Please cite the Zenodo record:
 
-> Bendini, H. N., & Körting, T. S. (2026). *Time Series Phenology Lab: from data cube to map with the Brazil Data Cube (notebook and reference samples, Teles Pires, Mato Grosso, 2019)*. Version 1.0.0. Zenodo. [https://doi.org/10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.24729292)
+> Bendini, H. N., & Körting, T. S. (2026). *Time Series Phenology Lab: from data cube to map with the Brazil Data Cube (notebook and reference samples, Teles Pires, Mato Grosso, 2019)*. Version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.24729292
 
 The DOI above always resolves to the latest version. Each release also has its own DOI, shown on the Zenodo page.
 

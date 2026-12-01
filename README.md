@@ -43,7 +43,7 @@ The three exercises are the building blocks of the complete workflow and can be 
 1. Click an **Open in Colab** badge above and run the cells in order.
 2. The complete workflow and Exercises 1 and 2 read the samples directly from this repository; no Google Drive is needed. To use **your own samples**, change the samples path in the parameter cell (a shapefile or GeoPackage of points with a class column) and update the class names in the `color` dictionary, when there is one.
 3. **Exercise 2** uses the BDC WTSS service, which requires an access token: store it in Colab *Secrets* (key icon) as `BDC_TOKEN`. Never write the token in the notebook.
-4. **Exercise 3** runs in R: in Colab, choose *Runtime → Change runtime type → R*. Its Landsat cube and TIMESAT outputs are **not included** in this repository; set the paths to your own data in the same format, or contact the authors.
+4. **Exercise 3** runs in R: in Colab, choose *Runtime → Change runtime type → R*. It downloads its data (Landsat EVI cube, TIMESAT metrics and samples, about 200 MB) from the Zenodo dataset [10.5281/zenodo.24730829](https://doi.org/10.5281/zenodo.24730829).
 
 To run locally: `pip install -r requirements.txt` and open the notebooks in Jupyter.
 
@@ -69,7 +69,7 @@ Both allow use, adaptation and redistribution, **as long as the authors are cred
 
 Please cite the Zenodo record:
 
-> Bendini, H. N., & Körting, T. S. (2026). *Time Series Phenology Lab: from data cube to map with the Brazil Data Cube (notebooks and reference samples, Teles Pires, Mato Grosso, 2019)*. Version 1.1.0. Zenodo. https://doi.org/10.5281/zenodo.24729291
+> Bendini, H. N., & Körting, T. S. (2026). *Time Series Phenology Lab: from data cube to map with the Brazil Data Cube (notebooks and reference samples, Teles Pires, Mato Grosso, 2019)*. Version 1.2.0. Zenodo. https://doi.org/10.5281/zenodo.24729291
 
 The DOI above always resolves to the latest version. Each release also has its own DOI, shown on the Zenodo page.
 

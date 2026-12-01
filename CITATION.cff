@@ -12,7 +12,7 @@ authors:
     given-names: "Thales Sehn"
     affiliation: "National Institute for Space Research (INPE)"
     orcid: "https://orcid.org/0000-0002-0876-0501"
-version: "1.1.0"
+version: "1.2.0"
 date-released: "2026-12-01"
 license:
   - MIT
@@ -56,3 +56,38 @@ references:
     start: 33
     end: 39
     doi: "10.5194/isprs-archives-XLVIII-M-1-2023-33-2023"
+  - type: article
+    title: "Detailed agricultural land classification in the Brazilian cerrado based on phenological information from dense satellite image time series"
+    authors:
+      - family-names: "Bendini"
+        given-names: "Hugo do Nascimento"
+      - family-names: "Fonseca"
+        given-names: "L. M. G."
+      - family-names: "Schwieder"
+        given-names: "M."
+      - family-names: "Körting"
+        given-names: "Thales Sehn"
+      - family-names: "Rufin"
+        given-names: "P."
+      - family-names: "Sanches"
+        given-names: "I. D. A."
+      - family-names: "Leitão"
+        given-names: "P. J."
+      - family-names: "Hostert"
+        given-names: "P."
+    journal: "International Journal of Applied Earth Observation and Geoinformation"
+    volume: 82
+    start: 101872
+    year: 2019
+    doi: "10.1016/j.jag.2019.05.005"
+  - type: data
+    title: "Landsat EVI time series (8-day, 2014–2015), TIMESAT phenometrics and reference samples for crop classification in northeastern São Paulo, Brazil"
+    authors:
+      - family-names: "Bendini"
+        given-names: "Hugo do Nascimento"
+      - family-names: "Körting"
+        given-names: "Thales Sehn"
+    publisher:
+      name: "Zenodo"
+    year: 2026
+    doi: "10.5281/zenodo.24730829"

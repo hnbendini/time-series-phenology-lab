@@ -57,27 +57,13 @@ Both allow use, adaptation and redistribution, **as long as the authors are cred
 
 Please cite the Zenodo record:
 
-> Bendini, H. N., & Körting, T. S. (2026). *Time Series Phenology Lab: from data cube to map with the Brazil Data Cube (notebook and reference samples, Teles Pires, Mato Grosso, 2019)*. Version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> Bendini, H. N., & Körting, T. S. (2026). *Time Series Phenology Lab: from data cube to map with the Brazil Data Cube (notebook and reference samples, Teles Pires, Mato Grosso, 2019)*. Version 1.0.0. Zenodo. [https://doi.org/10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.24729292)
 
 The DOI above always resolves to the latest version. Each release also has its own DOI, shown on the Zenodo page.
 
 ## Use of artificial intelligence
 
 This notebook was reviewed, commented and integrated **with the assistance of generative AI**: Claude Opus 5.5, by Anthropic, used through the Claude app in November and December 2026. The authors defined the objectives, methods and content, reviewed the results and are responsible for the material. The AI is not an author.
-
-**What was done with AI assistance**
-- The download, smoothing and classification exercises were combined into a single workflow, with simplified, sequential code commented line by line.
-- The polar metrics were implemented with the angle given by the date and an exact clip per quadrant.
-- The season detection rule defined by the author was implemented.
-- Spatial validation, the map and the area per class were added.
-- The material was translated into English.
-
-**How it was checked**
-- The notebook ran end to end, without errors, on **synthetic data** with a simulated STAC catalog. The development environment had no access to the BDC.
-- The polar areas were checked against an independent analytical calculation (differences around 1e-16).
-- **The authors must run the notebook with the real data before each release.**
-
-The references listed in the notebook were compiled with AI assistance; please check volumes and pages before reusing them.
 
 ## Authors
 

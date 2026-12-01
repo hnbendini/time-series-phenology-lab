@@ -1,0 +1,12 @@
+# Notebook dependencies (Python). On Google Colab almost everything is preinstalled;
+# the notebook installs pystac_client and rasterio in its first cell.
+numpy>=1.26
+pandas
+geopandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+rasterio
+shapely>=2.0
+pystac-client

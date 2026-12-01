@@ -1,0 +1,48 @@
+{
+  "title": "Time Series Phenology Lab: from data cube to map with the Brazil Data Cube (notebook and reference samples, Teles Pires, Mato Grosso, 2019)",
+  "upload_type": "software",
+  "description": "<p>Teaching notebook (Python, Google Colab) covering the complete workflow of land use and land cover mapping with satellite image time series from the Brazil Data Cube: cube extent defined by the samples, download through STAC, cloud masking, Whittaker smoothing, per-pixel metrics (statistical metrics, polar areas per quadrant and crop season detection), Random Forest with spatial validation, and the final map.</p><p>It includes 175 reference samples (points) from the Teles Pires region, Mato Grosso, Brazil, for 2019, in six classes: irrigated agriculture (center pivot), rainfed agriculture, water, urban area, native forest vegetation and native herbaceous-shrub vegetation. The samples were obtained by visual interpretation, following the protocol of Bendini et al. (2023).</p><p>Originally prepared for the Digital Image Processing course of the Graduate Program in Remote Sensing at INPE (Brazil). Code under the MIT License; text, figures and samples under CC BY 4.0.</p>",
+  "creators": [
+    {
+      "name": "Bendini, Hugo do Nascimento",
+      "affiliation": "São Paulo State University (UNESP)",
+      "orcid": "0000-0003-4435-7610"
+    },
+    {
+      "name": "Körting, Thales Sehn",
+      "affiliation": "National Institute for Space Research (INPE)",
+      "orcid": "0000-0002-0876-0501"
+    }
+  ],
+  "license": "MIT",
+  "language": "eng",
+  "keywords": [
+    "satellite image time series",
+    "remote sensing",
+    "phenology",
+    "Brazil Data Cube",
+    "CBERS-4",
+    "Whittaker smoother",
+    "polar metrics",
+    "crop season detection",
+    "Random Forest",
+    "agricultural mapping",
+    "irrigated agriculture",
+    "Teles Pires",
+    "reference samples"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5194/isprs-archives-XLVIII-M-1-2023-33-2023",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "https://github.com/hnbendini/time-series-phenology-lab",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Developed with the assistance of generative AI (Claude Opus 5.5, Anthropic), with review by the authors. See 'Use of artificial intelligence' in the README."
+}

@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: "If you use this notebook or the reference samples, please cite them as below."
+title: "Time Series Phenology Lab: from data cube to map with the Brazil Data Cube (notebook and reference samples, Teles Pires, Mato Grosso, 2019)"
+type: software
+authors:
+  - family-names: "Bendini"
+    given-names: "Hugo do Nascimento"
+    email: "hnbendini@gmail.com"
+    affiliation: "São Paulo State University (UNESP)"
+    orcid: "https://orcid.org/0000-0003-4435-7610"
+  - family-names: "Körting"
+    given-names: "Thales Sehn"
+    affiliation: "National Institute for Space Research (INPE)"
+    orcid: "https://orcid.org/0000-0002-0876-0501"
+version: "1.0.0"
+date-released: "2026-12-01"
+license:
+  - MIT
+  - CC-BY-4.0
+# doi: "10.5281/zenodo.XXXXXXX"          # after the first Zenodo release
+repository-code: "https://github.com/hnbendini/time-series-phenology-lab"
+keywords:
+  - satellite image time series
+  - remote sensing
+  - phenology
+  - Brazil Data Cube
+  - CBERS-4
+  - Whittaker smoother
+  - polar metrics
+  - crop season detection
+  - Random Forest
+  - agricultural mapping
+  - irrigated agriculture
+  - Teles Pires
+references:
+  - type: conference-paper
+    title: "Irrigated agriculture mapping in a semi-arid region in Brazil based on the use of Sentinel-2 data and Random Forest algorithm"
+    authors:
+      - family-names: "Bendini"
+        given-names: "Hugo do Nascimento"
+      - family-names: "Fonseca"
+        given-names: "L. M. G."
+      - family-names: "Bertolini"
+        given-names: "C. A."
+      - family-names: "Mariano"
+        given-names: "R. F."
+      - family-names: "Fernandes Filho"
+        given-names: "A. S."
+      - family-names: "Fontenelle"
+        given-names: "T. H."
+      - family-names: "Ferreira"
+        given-names: "D. A. C."
+    year: 2023
+    collection-title: "The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences"
+    volume: "XLVIII-M-1-2023"
+    start: 33
+    end: 39
+    doi: "10.5194/isprs-archives-XLVIII-M-1-2023-33-2023"

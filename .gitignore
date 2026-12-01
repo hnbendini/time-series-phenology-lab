@@ -1,0 +1,13 @@
+# Notebook outputs
+outputs/
+*.tif
+*.tiff
+*.joblib
+*_legend.csv
+sample_seasons.csv
+
+# Environment and temporary files
+.ipynb_checkpoints/
+__pycache__/
+.env
+*.secret

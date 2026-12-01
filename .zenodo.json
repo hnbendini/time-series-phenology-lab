@@ -1,7 +1,7 @@
 {
-  "title": "Time Series Phenology Lab: from data cube to map with the Brazil Data Cube (notebook and reference samples, Teles Pires, Mato Grosso, 2019)",
+  "title": "Time Series Phenology Lab: from data cube to map with the Brazil Data Cube (notebooks and reference samples, Teles Pires, Mato Grosso, 2019)",
   "upload_type": "software",
-  "description": "<p>Teaching notebook (Python, Google Colab) covering the complete workflow of land use and land cover mapping with satellite image time series from the Brazil Data Cube: cube extent defined by the samples, download through STAC, cloud masking, Whittaker smoothing, per-pixel metrics (statistical metrics, polar areas per quadrant and crop season detection), Random Forest with spatial validation, and the final map.</p><p>It includes 175 reference samples (points) from the Teles Pires region, Mato Grosso, Brazil, for 2019, in six classes: irrigated agriculture (center pivot), rainfed agriculture, water, urban area, native forest vegetation and native herbaceous-shrub vegetation. The samples were obtained by visual interpretation, following the protocol of Bendini et al. (2023).</p><p>Originally prepared for the Digital Image Processing course of the Graduate Program in Remote Sensing at INPE (Brazil). Code under the MIT License; text, figures and samples under CC BY 4.0.</p>",
+  "description": "<p>Teaching notebooks (Python and R, Google Colab). The main notebook covers the complete workflow of land use and land cover mapping with satellite image time series from the Brazil Data Cube: cube extent defined by the samples, download through STAC, cloud masking, Whittaker smoothing, per-pixel metrics (statistical metrics, polar areas per quadrant and crop season detection), Random Forest with spatial validation, and the final map. Three exercises cover its building blocks: data cubes and time series smoothing; WTSS time series, decomposition (harmonic regression, STL) and phenometrics; and classification with statistical, polar and TIMESAT metrics (R).</p><p>It includes 175 reference samples (points) from the Teles Pires region, Mato Grosso, Brazil, for 2019, in six classes: irrigated agriculture (center pivot), rainfed agriculture, water, urban area, native forest vegetation and native herbaceous-shrub vegetation. The samples were obtained by visual interpretation, following the protocol of Bendini et al. (2023).</p><p>Originally prepared for the Digital Image Processing course of the Graduate Program in Remote Sensing at INPE (Brazil). Code under the MIT License; text, figures and samples under CC BY 4.0.</p>",
   "creators": [
     {
       "name": "Bendini, Hugo do Nascimento",
@@ -44,5 +44,6 @@
       "scheme": "url"
     }
   ],
-  "notes": "Developed with the assistance of generative AI (Claude Opus 5.5, Anthropic), with review by the authors. See 'Use of artificial intelligence' in the README."
+  "notes": "Developed with the assistance of generative AI (Claude Opus 5.5, Anthropic), with review by the authors. See 'Use of artificial intelligence' in the README.",
+  "version": "1.1.0"
 }
